@@ -200,6 +200,9 @@ Event types: =send=, =ask=, =view=, =close=, =interrupt=
 
 * Testing
 
+Run =bash tests/test-message-cli.sh= to check the messaging commands with a
+stub =emacsclient=. This test does not require an Emacs server.
+
 See [[file:tests/test-instructions.md][tests/test-instructions.md]] for a manual test workflow you can give to an agent. Each test includes expected behavior so the agent can verify things work correctly.
 
 * Sandboxed Workflow (WIP)
